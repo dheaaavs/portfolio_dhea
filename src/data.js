@@ -230,7 +230,6 @@ export const listProyek = [
     nama: "Sistem Perpustakaan",
     desk: "A web-based library management system that streamlines book cataloging, member management, borrowing and return transactions, and report generation. The system provides role-based access for administrators, librarians, managers, and members to ensure efficient and secure library operations.",
     tools: ["HTML", "CSS", "PHP", "JavaScript", "SQL", "Bootstrap", "XAMPP"],
-    link:"", 
     dad: "300",
   },
   {
