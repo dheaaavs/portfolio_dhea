@@ -89,7 +89,7 @@ function App() {
           <div className='flex items-center gap-6'>
             <div>
               <h1 className='text-4xl mb-1'>
-                4<span className='text-violet-500'>+</span>
+                6<span className='text-violet-500'>+</span>
               </h1>
               <p>Academy Project</p>
             </div>
@@ -213,15 +213,18 @@ function App() {
                     <p className='py-1 px-3 border border-zinc-500 bg-zinc-600 rounded-md font-semibold' key={index}>{tool}</p>
                   ))}
                 </div>
-                <div className='mt-8 text-center'>
-                  <a href={proyek.link} className='bg-violet-300 p-3 rounded-lg block border border-zinc-600 hover:bg-violet-200'>Lihat Website</a>
+                {proyek.link && (
+                <div className="mt-8 text-center">
+                  <a href={proyek.link} target="_blank" rel="noopener noreferrer" className="bg-violet-300 p-3 rounded-lg block border border-zinc-600 hover:bg-violet-200">
+                    Lihat Website
+                  </a>
                 </div>
+              )}
               </div>
           </div>
           ))}
       </div>
     </div>
-
     </div>
     </>
   )
