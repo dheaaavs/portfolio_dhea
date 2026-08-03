@@ -19,7 +19,6 @@ createRoot(document.getElementById('root')).render(
     <div className="container mx-auto px-4">
       <Navbar />
       <App />
-      <Footer />
     </div>
       </StrictMode>,
 )
